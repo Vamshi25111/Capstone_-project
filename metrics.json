@@ -1,0 +1,24 @@
+{
+  "protocol": {
+    "dataset": "ConorsCode/open-jobs-data (snapshot in data/jobs.json)",
+    "postings_total": 33789,
+    "index_size": 32245,
+    "test_queries": 1544,
+    "min_department_count": 5,
+    "test_fraction": 0.2,
+    "seed": 42,
+    "k": 10
+  },
+  "random_baseline": {
+    "precision_at_10": 0.006865284974093265,
+    "mrr_at_10": 0.022009673904103955
+  },
+  "word": {
+    "precision_at_10": 0.24961139896373055,
+    "mrr_at_10": 0.47859815774323544
+  },
+  "word+char": {
+    "precision_at_10": 0.2591321243523316,
+    "mrr_at_10": 0.4981633974833456
+  }
+}
